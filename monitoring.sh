@@ -4,6 +4,7 @@ SERVER="8.8.8.8"
 LOG="monitoring.log"
 
 echo "Monitoring jaringan dimulai..."
+echo "Monitoring bandwidth..."
 
 ping -c 1 $SERVER > /dev/null
 
